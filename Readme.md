@@ -27,7 +27,7 @@ Vous le trouverez :
   
 - IWDEE : dans l'auberge de Kuldahar.
   
-- BGT : tous les emplacement cités sauf celui de IWDEE.
+- BGT/EET : tous les emplacement cités sauf celui de IWDEE.
 
 -------------
 
@@ -45,4 +45,4 @@ You'll find it :
   
 - IWDEE: in Kuldahar inn.
   
-- BGT: all locations except IWDEE.
+- BGT/EET: all locations except IWDEE.
